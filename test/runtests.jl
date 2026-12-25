@@ -13,3 +13,4 @@ end
 
 include("e2e_test.jl")
 include("property_test.jl")
+include("project_tests.jl")
