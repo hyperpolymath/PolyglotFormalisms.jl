@@ -1,0 +1,14 @@
+// SPDX-License-Identifier: CC-BY-SA-4.0
+// Copyright (c) Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
+= Changelog
+
+All notable changes to PolyglotFormalisms.jl are documented in this file, starting with 1.1.1.
+
+== [1.1.1] - unreleased
+
+=== Removed
+- Nine weak dependencies with placeholder uuids (TPUCompute, NPUAccel, DSPLibs, FPGASynthesis, VPURuntime, QPUInterface, PPUCompute, MathAccel, CryptoAccel) and their extensions. The packages do not exist, so the extensions could never load.
+
+=== Fixed
+- `[compat]` bounds for every remaining weak dependency.
+- The README install steps work while the package is not in General.
